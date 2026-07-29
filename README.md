@@ -1,4 +1,4 @@
-# Agenda de Aluguel - Sítio Shalom
+# Agenda de Aluguel - Hotel 123
 
 Sistema de consulta de disponibilidade e gerenciamento de reservas para locação de espaços.
 
@@ -88,6 +88,37 @@ npm run dev
 ```
 
 O servidor iniciará em `http://localhost:8080`.
+
+## Customização
+
+### Alterar nome do estabelecimento
+
+O nome "Hotel 123" aparece nas páginas `Index.tsx` e `Disponibilidade.tsx`:
+
+```
+src/pages/Index.tsx:16
+src/pages/Disponibilidade.tsx:131
+```
+
+Altere a string `Hotel 123` para o nome desejado em ambos os arquivos.
+
+### Alterar número do WhatsApp
+
+O número de contato para reservas está em `src/pages/Disponibilidade.tsx:244`:
+
+```ts
+const whatsappUrl = `https://wa.me/99999999999?text=...`;
+```
+
+Substitua `99999999999` pelo número com código do país (ex: `5511999999999`).
+
+### Alterar link de localização
+
+O link "Ver Localização" aponta para um Google Photos. Edite a URL em `src/pages/Disponibilidade.tsx:141`:
+
+```tsx
+window.open('https://photos.app.goo.gl/seu-link', '_blank')
+```
 
 ## Estrutura do Projeto
 

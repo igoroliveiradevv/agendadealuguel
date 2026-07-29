@@ -13,7 +13,7 @@ const Index = () => {
             <Calendar className="h-16 w-16" />
           </div>
         </div>
-        <h1 className="mb-4 text-5xl font-bold">Consulta de Disponibilidade - Sítio Shalom</h1>
+        <h1 className="mb-4 text-5xl font-bold">Consulta de Disponibilidade - Hotel 123</h1>
         <p className="mb-2 text-xl text-white/90">Verifique os horários disponíveis para locação</p>
         <p className="mb-8 text-sm text-white/70">Consulte gratuitamente a disponibilidade do espaço</p>
         <Button

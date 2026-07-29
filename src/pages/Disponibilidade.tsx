@@ -128,7 +128,7 @@ const Disponibilidade = () => {
               <Calendar className="h-12 w-12" />
             </div>
           </div>
-          <h1 className="mb-4 text-4xl font-bold">Consulta de Disponibilidade - Sítio Shalom</h1>
+          <h1 className="mb-4 text-4xl font-bold">Consulta de Disponibilidade - Hotel 123</h1>
           <p className="text-lg text-white/90">
             Verifique a disponibilidade do espaço para a data e horário desejados
           </p>
@@ -241,7 +241,7 @@ const Disponibilidade = () => {
                             
                             // Create WhatsApp link with dynamic message
                             const message = `Olá! Gostaria de realizar uma reserva para o dia ${formattedDate} - ${shiftName}`;
-                            const whatsappUrl = `https://wa.me/5571991146745?text=${encodeURIComponent(message)}`;
+                            const whatsappUrl = `https://wa.me/99999999999?text=${encodeURIComponent(message)}`;
                             
                             window.open(whatsappUrl, '_blank');
                           } else {
